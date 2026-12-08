@@ -798,7 +798,7 @@ body{
  </div>
 </section>
 
-<audio id="song" loop preload="auto" playsinline webkit-playsinline><source src="music/cancion.mp3" type="audio/mpeg"></audio>
+<audio id="song" loop preload="auto" playsinline webkit-playsinline><source src="cancion.mp3" type="audio/mpeg"></audio>
 <main id="page">
 <header class="hero" id="top">
  <div class="hero-inner">
@@ -807,7 +807,7 @@ body{
   <p class="hero-sub">Dos mitades, un mismo corazón. Y una historia que recién comienza.</p>
   <div class="photo-stage" id="photoStage">
    <div class="photo-pair" id="photoPair">
-    <img src="assets/manos_corazon.jpg" alt="Nuestras manos juntas formando un corazón" fetchpriority="high" decoding="async">
+    <img src="manos_corazon.jpg" alt="Nuestras manos juntas formando un corazón" fetchpriority="high" decoding="async">
    </div>
    <svg class="heart-draw" viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true">
     <path class="heart-draw-path" pathLength="1000" d="M50 68 C43 62 8 39 5 25 C2 11 13 3 26 4 C38 4 46 12 50 23 C54 12 62 4 74 4 C87 3 98 11 95 25 C92 39 57 62 50 68 Z"/>
@@ -919,7 +919,7 @@ body{
  <p>Antes de conocerte, este pequeñito todavía no sabía que algún día iba a querer tanto a alguien.</p>
  <button class="reveal-gate" id="babyButton">Abrir la última sorpresita <span>♡</span></button>
  <div class="baby-panel" id="babyPanel">
-  <img loading="lazy" decoding="async" src="assets/tu_de_bebe.jpg" alt="Yo cuando era bebé">
+  <img loading="lazy" decoding="async" src="tu_de_bebe.jpg" alt="Yo cuando era bebé">
   <div><h3>Y aunque crezca...</h3><p class="lead">Quiero ser siempre tu bebé. ♡</p><p>Este pequeñito también quería aparecer en nuestro primer mes. Ahora ya sabes de dónde viene tu bebé.</p></div>
  </div>
 </section>
@@ -965,7 +965,7 @@ async function startContinuousMusic(){
    if(!audioCtx) audioCtx=new AC();
    if(audioCtx.state==='suspended') await audioCtx.resume();
    if(!audioBuffer){
-    const res=await fetch('music/cancion.mp3');
+    const res=await fetch('cancion.mp3');
     if(!res.ok) throw new Error('HTTP '+res.status);
     const arr=await res.arrayBuffer();
     audioBuffer=await audioCtx.decodeAudioData(arr);
